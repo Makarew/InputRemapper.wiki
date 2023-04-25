@@ -82,3 +82,7 @@ Mouse Inputs - Added In v1.1.0
 * MouseRight - Right Click
 * WheelUp - Scroll Wheel Up
 * WheelDown - Scroll Wheel Down
+
+Sensitivity - Added In v1.1.0
+* SensitivityX
+* SensitivityY
