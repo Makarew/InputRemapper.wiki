@@ -74,3 +74,11 @@ The following inputs are supported (Anything in parenthesis or after a dash shou
 * KeypadPeriod (.)
 * Escape
 * F keys - Put "F" followed by the number
+
+Mouse Inputs - Added In v1.1.0
+* MouseX - Horizontal Mouse Movement
+* MouseY - Vertical Mouse Movement
+* MouseLeft - Left Click
+* MouseRight - Right Click
+* WheelUp - Scroll Wheel Up
+* WheelDown - Scroll Wheel Down
